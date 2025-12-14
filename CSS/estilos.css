@@ -1,0 +1,32 @@
+/* Selector de etiqueta */
+h1 {
+  color: rgb(145, 35, 147);
+  text-align: center;
+}
+
+/* Selector de clase */
+.texto-destacado {
+  font-weight: bold;
+  color: rgb(190, 37, 190);
+}
+
+/* Selector de ID */
+#foto-principal {
+  width: 120px;              
+  height: auto;              
+  display: block;           
+  margin: 0 auto;          
+  border-radius: 50%;        
+  border: 2px dashed rgb(98, 0, 255);   
+}
+/* Estilos generales */
+body {
+  background-color:#EDE9FE;
+
+  text-align: center;
+  font-family: sans-serif;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
