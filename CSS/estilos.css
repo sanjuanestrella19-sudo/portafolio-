@@ -1,32 +1,135 @@
 /* Selector de etiqueta */
 h1 {
-  color: rgb(145, 35, 147);
+  color: rgb(172, 139, 172);
   text-align: center;
 }
 
 /* Selector de clase */
 .texto-destacado {
   font-weight: bold;
-  color: rgb(190, 37, 190);
+  color: rgb(33, 30, 33);
 }
 
 /* Selector de ID */
 #foto-principal {
-  width: 120px;              
+  width: 300px;              
   height: auto;              
   display: block;           
   margin: 0 auto;          
   border-radius: 50%;        
-  border: 2px dashed rgb(98, 0, 255);   
+  border: 2px dashed rgb(176, 169, 107);   
 }
 /* Estilos generales */
 body {
-  background-color:#EDE9FE;
-
-  text-align: center;
-  font-family: sans-serif;
+    background-color: #d4d2b4;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
 }
+
 ul {
   list-style-type: none;
   padding: 0;
 }
+
+
+/*  DISEÑO DE MIS CARTAS  */
+
+/* ===== Selectores de ETIQUETA ===== */
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* ===== Contenedor principal ===== */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+/* ===== Selectores de CLASE ===== */
+.card {
+    background-color: #ffffff;
+    width: 100%;          /* se alarga a ambos lados */
+    max-width: 1200px;    /* límite para que no se vea gigante */
+    padding: 25px;
+    margin: 0 auto;      /* la centra correctamente */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+
+.imagen {
+    width: 100%;        /* ocupa todo el ancho de la card */
+     height: 200px;      /* 🔹 aquí reduces qué tan larga (alta) */
+    object-fit: cover;      /* mantiene proporción */
+    display: block;
+    border-radius: 10px;
+}
+
+
+.descripcion {
+    text-align: justify;
+}
+
+.tecnologias li {
+    margin-bottom: 5px;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: #c8a6e2;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ===== Selectores de ID ===== */
+#proyecto1 {
+    border: 2px solid #e5e7eb;
+}
+
+#demo {
+    background-color: #85c982;
+}
+
+#codigo {
+    background-color: #85c982;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+    .card {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .botones {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+

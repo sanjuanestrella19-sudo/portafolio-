@@ -1,40 +1,120 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Perfil de Estrella</title>
-  <link rel="stylesheet" href="CSS/estilos.css">
-
+    <meta charset="UTF-8">
+    <title>Perfil de Estrella</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
 </head>
+
 <body>
 
-  <!-- Encabezado principal -->
-  <h1>Estrella Garcia San Juan</h1>
+    <!-- CONTENEDOR GENERAL -->
+    <div class="contenido">
+     <img id="foto-principal" src="Img/fotoperfil.png" alt="Mi foto de perfil">
+        <!-- Encabezado principal -->
+        <h1>Estrella Garcia San Juan</h1>
 
-  <!-- Contenido descriptivo -->
-  <p>
-    Les dare una breve descripcion sobre mi. Me gusta mucho la tecnologia y el desarrollo web pero de Backend o Fronted prefiero ser fullstack 
-    me gusta ser parte de lo interno de la pagina como de lo externo que ve el usuario de igual manera la programacion no es lo unico que me gusta
-    tambien me gusta saber sobre leyes y jugar basketbol en mis tiempos libres. de igual manera me gustan los carros 
-    en un tiempo mas adelante me gustaria tener mi propio carro tuneado por mi y bueno eso es una breve descripcion maia
-  </p>
+        <!-- Descripción -->
+        <p class="descripcion-principal">
+            Les daré una breve descripción sobre mí. Me gusta mucho la tecnología y el desarrollo web,
+            pero de Backend o Frontend prefiero ser fullstack. Me gusta ser parte de lo interno de la
+            página como de lo externo que ve el usuario. También me gusta saber sobre leyes y jugar
+            básquetbol en mis tiempos libres. Más adelante me gustaría tener mi propio carro tuneado por mí.
+        </p>
+        
 
-  <!-- Elemento visual -->
-  <img id="foto-principal" src="Img/fotoperfil.png" alt="Mi foto de perfil">
+        <!-- Información -->
+        <ul class="info">
+            <li>Edad: 19</li>
+            <li>Ciudad: CDMX</li>
+            <li>Profesión: Becaria del programa Jóvenes Construyendo el Futuro</li>
+            <li>Celular: 5530065968</li>
+            <li><a href="mailto:sanjuanestrella19@gmail.com">Correo</a></li>
+        </ul>
 
-  <!-- Información organizada -->
-  <ul>
-    <li>Edad: 19</li>
-    <li>Ciudad: CDMX</li>
-    <li>Profesión:Becaria del programa Jovenes Construyendo el Futuro</li>
-    <li>Celular: 5530065968</li>
-    <a href="mailto:tuemail@example.com">Correo</a>
-  </ul>
+        <!-- Redes -->
+        <p class="texto-destacado">Encuéntrame en mis redes:</p>
+        <div class="redes">
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://github.com/sanjuanestrella19-sudo">GitHub</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+        </div>
 
-  <!-- Conectividad -->
-  <p class="texto-destacado">Encuéntrame en mis redes:</p>
-  <a href="https://www.facebook.com/">facebook</a> |
-  <a href="https://github.com/sanjuanestrella19-sudo">GitHub</a> |
-  <a href="https://www.instagram.com/">Instagram</a>
+        <!-- CARD DE PROYECTO -->
+       <div class="container">
+            <div class="card" id="proyecto1">
+                <h2 class="titulo">Test de Navidad</h2>
+                <img src="Img/formulario.png" alt="Formulario del test de Navidad" class="imagen">
+
+                <p class="descripcion">
+                   Este proyecto consistio en crear una primera pagina donde los usuarios iban a responder las preguntas para seber que personaje de navidad te representa mejor y al final te daba un resultado con una imagen y una descripcion del personaje que te habia tocado.
+                    el mensaje te llegaba por via correo electronico.para poder crear el diseño del test usamos los lenguajes de frontrnd como HTML y Css y para realizar el envio de datos y el guardado donde el usuario va a guardar sus datos para poder darle una respuesta al
+                     usuario de acuerdo a lo que contesto usamos para la base de datos fue MySQL y para el backend usamos PHP y laravel como fremword
+                </p>
+
+                <ul class="tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>Laravel</li>
+                </ul>
+
+                <div class="botones">
+                    <a href="Img/navidad.png" target="_blank" class="btn">Ver Demo</a>
+                    <a href="https://github.com/sanjuanestrella19-sudo/test-navidad-laravel" class="btn">Código</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD DE PROYECTO 2 -->
+        <div class="container">
+            <div class="card" id="proyecto2">
+                <h2 class="titulo">Calculadora Python</h2>
+                <img src="Img/calculadora.png" alt="Captura de la calculadora en Python" class="imagen">
+
+                <p class="descripcion">
+                    Este proyecto se realizó en Python puro, sin diseño ni frameworks. Utilizamos Programación Orientada a Objetos (POO) y el resultado de las operaciones se mostraba en la terminal de Visual Studio Code. La calculadora acepta suma, resta, multiplicación y división.
+                </p>
+
+                <ul class="tecnologias">
+                    <li>Python</li>
+                    <li>POO</li>
+                </ul>
+
+                <div class="botones">
+                    <a href="https://www.codigopiton.com/wp-content/uploads/2022/10/ejemplo_animado_uso_calculadora_python.gif" target="_blank" class="btn">Ver Demo</a>
+                    <a href="https://github.com/sanjuanestrella19-sudo/calculadora-POO" class="btn">Código</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD DE PROYECTO 3 -->
+        <div class="container">
+            <div class="card" id="proyecto3">
+                <h2 class="titulo">Sistema de Evaluaciones</h2>
+                <img src="Img/evaluaciones.png" alt="Captura del sistema de evaluaciones" class="imagen">
+
+                <p class="descripcion">
+                    Este proyecto fue un sistema de evaluaciones donde el usuario ingresaba la cantidad de materias y se calculaba su calificación final, la cual se guardaba en la base de datos. Se utilizó MySQL para la base de datos, PHP y el framework Laravel para el backend, además de HTML y CSS para el diseño.
+                </p>
+
+                <ul class="tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>Laravel</li>
+                </ul>
+
+                <div class="botones">
+                    <a href="Img/registro.png" target="_blank" class="btn">Ver Demo</a>
+                    <a href="https://github.com/sanjuanestrella19-sudo/formulario" class="btn">Código</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
 </html>
